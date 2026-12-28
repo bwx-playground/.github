@@ -6,11 +6,10 @@ I'm Bewox 🧔, an SRE with about ten years of infrastructure behind me. This is
 
 ## Start with a story
 
-- 🔥 [**The day DNS broke four times in a row**](https://bewox.icipicip.com/the-day-dns-broke-four-times-in-a-row/): one tiny app, the same "no such host" error, and four separate causes.
-- 🌳 [**The day I gave my cluster a family tree**](https://bewox.icipicip.com/the-day-i-gave-my-cluster-a-family-tree/): I tidied up 17 Argo CD apps and briefly took my own dashboard offline.
-- 🔍 [**The one header I trust**](https://bewox.icipicip.com/one-header-i-trust/): a one-file Go service that tells you your IP, and why it ignores `X-Forwarded-For`.
+- ☁️ [**I put a tiny cloud in my house**](https://bewox.icipicip.com/i-put-a-tiny-cloud-in-my-house/): Kubernetes on one Raspberry Pi 4, the four mistakes in my first install, and whether I can get it back after I break it.
+- 🛠️ [**k3s-on-pi**](https://github.com/bwx-playground/k3s-on-pi): the playbooks and scripts from that story, to install, back up, upgrade and restore your own.
 
-Want to build your own? Start with [putting k3s on a Pi](https://bewox.icipicip.com/i-put-a-tiny-cloud-in-my-house/), then [teach it to deploy itself](https://bewox.icipicip.com/teaching-my-cluster-to-deploy-itself/).
+More stories are being rewritten and will be back.
 
 ## What fits on one Raspberry Pi
 
