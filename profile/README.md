@@ -21,7 +21,6 @@ More than I expected. It has 8 GB of RAM, an SD card and a noisy little fan, and
 | Let traffic in | Gateway API, NGINX Gateway Fabric, MetalLB, Cloudflare Tunnel |
 | Encrypt traffic between apps | Istio in ambient mode |
 | Look after secrets and certificates | Vault, Sealed Secrets, cert-manager |
-| Store images and charts | zot |
 
 ## Take something home
 
